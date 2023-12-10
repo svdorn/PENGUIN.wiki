@@ -4,6 +4,6 @@ Welcome to the PENGUIN wiki!
 PENGUIN (PolygENic Genetic confoUnding INference) is a variance component analytical framework to control for genome-wide confounding effects in epidemiologic association studies.
 
 # Contents of the wiki
-* [Install](https://github.com/qlu-lab/GSUB/wiki/1.-Preparation-for-GSUB) `PENGUIN` and prepare the data required.
+* [Install](https://github.com/svdorn/PENGUIN/wiki/1.-Preparation-for-PENGUIN) `PENGUIN` and prepare the data required.
 * [Run](https://github.com/qlu-lab/GSUB/wiki/2.-Running-GSUB) `PENGUIN`.
 * [Example](https://github.com/qlu-lab/GSUB/wiki/3.-Real-example-for-GSUB) of running `PENGUIN` using real data.
